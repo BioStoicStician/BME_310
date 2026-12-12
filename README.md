@@ -1,6 +1,7 @@
 # BME_310 — Embedded Systems Sessional (Python & OOP Tutorials)
 
-Tutorial codebase developed for students of **BME 310 (Embedded Systems Sessional)** in the Undergraduate Program in Biomedical Engineering (MIST), made public as a learning resource for Python programming and object-oriented design.
+> **Status: Archived / Not Maintained**
+> This tutorial codebase was developed for students of **BME 310 (Embedded Systems Sessional)** in the Undergraduate Program in Biomedical Engineering (MIST) and is preserved here strictly for archival and educational reference. It is no longer actively maintained.
 
 ## Companion Video Lectures
 
